@@ -1,2 +1,3 @@
-# multitenant-k8s
-End-to-End multi tenant Kubernetes implementation running multi node kind cluster. Features automated tenant onboarding via Helm, hard workload isolation, eBPF network isolation and tenant scoped observability
+#Multi tenant K8's
+
+The purpose of this is to emulate a production grade multi tenant Kubernetes cluster using multi node kind cluster with hard isolation, per tenant scope observability along with eBPF network isolation.
